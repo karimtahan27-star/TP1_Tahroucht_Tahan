@@ -1,1 +1,2 @@
 Tahroucht Amine et Tahan Karim
+Explication du fonctionnement de Git
