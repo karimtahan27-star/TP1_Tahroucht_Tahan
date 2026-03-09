@@ -28,7 +28,9 @@ public class System_hospitalier {
     public void recevoirRequete(Requête requete) {
         listRequetes.add(requete);
         String analyse =  analyserRequete(requete);
+//Cette méthode analyse les requetes entrantes pour les trier en priorité.
         String comparaisonDonnees = comparerDonnes();
+// Cette méthode compare les dossiers patients pour éviter les doublons.
         System.out.println(analyse);
         System.out.println(comparaisonDonnees);
     }
